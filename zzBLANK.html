@@ -1,0 +1,285 @@
+<!--A Design by W3layouts
+Author: W3layout
+Author URL: http://w3layouts.com
+License: Creative Commons Attribution 3.0 Unported
+License URL: http://creativecommons.org/licenses/by/3.0/
+-->
+<!DOCTYPE html>
+<html>
+<head>
+<title>PGA Golf Pick'em Challenge: BLANK TOURNAMENT</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<script type="application/x-javascript"> addEventListener("load", function() { setTimeout(hideURLbar, 0); }, false); function hideURLbar(){ window.scrollTo(0,1); } </script>
+<link href="css/bootstrap.css" rel='stylesheet' type='text/css' />
+<link href="css/style.css" rel='stylesheet' type='text/css' />
+<script src="js/jquery-1.11.0.min.js"></script>
+<link href='http://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,700italic,800italic,400,300,600,700,800' rel='stylesheet' type='text/css'>
+<!---- start-smoth-scrolling---->
+<script type="text/javascript" src="js/move-top.js"></script>
+<script type="text/javascript" src="js/easing.js"></script>
+<script type="text/javascript">
+			jQuery(document).ready(function($) {
+				$(".scroll").click(function(event){
+					event.preventDefault();
+					$('html,body').animate({scrollTop:$(this.hash).offset().top},1000);
+				});
+			});
+		</script>
+<!--start-smoth-scrolling-->
+<!--start-top-nav-script-->
+		<script>
+			$(function() {
+				var pull 		= $('#pull');
+					menu 		= $('nav ul');
+					menuHeight	= menu.height();
+				$(pull).on('click', function(e) {
+					e.preventDefault();
+					menu.slideToggle();
+				});
+				$(window).resize(function(){
+	        		var w = $(window).width();
+	        		if(w > 320 && menu.is(':hidden')) {
+	        			menu.removeAttr('style');
+	        		}
+	    		});
+			});
+		</script>
+<!--End-top-nav-script-->
+<!--Table formatting-->
+<style>
+table {
+    font-family: 'Open Sans', sans-serif;
+    border-collapse: collapse;
+    width: 100%;
+}
+
+td, th {
+    border: 0.5px solid #dddddd;
+    text-align: center;
+    padding: 2px;
+}
+
+</style>
+<!--End of Table formatting-->
+</head>
+<body>
+<!--start-header-->
+	<div class="header" id="home">
+		<div class="container">
+			<div class="head">
+			<div class="logo">
+				<a href="index.html"><img src="images/PGA_Logo.png" alt="" /></a>
+			</div>
+			<div class="navigation">
+				 <span class="menu"></span>
+					<ul class="navig">
+						<li><a href="index.html">home</a></li>
+						<li><a href="schedule.html">schedule</a></li>
+						<li><a href="weekly.html">weekly</a></li>
+						<li><a href="stats.html">stats</a></li>
+						<li><a href="rules.html">rules</a></li>
+						<li><a href="archive.html">archive</a></li>
+						<li><a href="t_summary.html" class="active">tournament summary</a></li>
+					</ul>
+			</div>
+				<div class="clearfix"></div>
+			</div>
+			</div>
+		</div>
+	<!-- script-for-menu -->
+	<!-- script-for-menu -->
+		 <script>
+				$("span.menu").click(function(){
+					$(" ul.navig").slideToggle("slow" , function(){
+					});
+				});
+		 </script>
+		 <!-- script-for-menu -->
+
+	 <!--start-advn-->
+	 <div class="advn">
+	 	<div class="container">
+	 		<div class="advn-main">
+	 			<h3>Tournament Summary:<BR>BLANK</h3>
+        <BR>
+
+        <form name="stats_menu">
+          <p align="center">
+            <select style="width:300px;font-size:12px;color:black;font-family:arial;background-color:#ffffff;" name="menu1" size="1" onChange="go()">
+							<option value="t_summary.html">Select Another Tournament...</option>
+               <option value="zz3mopen.html">3M Open</a></option>
+               <option value="zzarnoldpalmerinv.html">Arnold Palmer Invitational</a></option>
+               <option value="zzattbyronnelson.html">AT&T Byron Nelson</a></option>
+               <option value="zzgenesisopen.html">Genesis Open</a></option>
+               <option value="zzfarmersinsurance.html">Farmers Insurance</a></option>
+               <option value="zzjohndeereclassic.html">John Deere Classic</a></option>
+               <option value="zzopenchampionship.html">Open Championship</a></option>
+               <option value="zzpebblebeach.html">Pebble Beach Pro-Am</a></option>
+               <option value="zzpgachampionship.html">PGA Championship</a></option>
+               <option value="zzplayerschampionship.html">Players Championship</a></option>
+               <option value="zzsonyopen.html">Sony Open</a></option>
+               <option value="zzthehondaclassic.html">The Honda Classic</a></option>
+               <option value="zzthemasters.html">The Masters</a></option>
+               <option value="zzthememorial.html">The Memorial</a></option>
+               <option value="zzrbcheritage.html">RBC Heritage</a></option>
+               <option value="zzusopen.html">US Open</a></option>
+               <option value="zzvalerotexasopen.html">Valero Texas Open</a></option>
+               <option value="zzwastemgmtopen.html">Waste Management Phoenix Open</a></option>
+               <option value="zzwellsfargo.html">Wells Fargo Championship</a></option>
+               <option value="zzwgcmexicochampionship.html">WGC-Mexico Championship</a></option>
+               <option value="zzwyndhamchampionship.html">Wyndham Championship</a></option>
+               <option value="">***The Playoffs***</a></option>
+               <option value="zzplayoffs1.html">Playoffs #1 (Northern Trust, Barclays)</a></option>
+               <option value="zzplayoffs2.html">Playoffs #2 (BMW Championship)</a></option>
+             </select>
+           </p>
+
+      
+          <script type="text/javascript">
+           <!--
+            function go(){
+            location=
+              document.stats_menu.menu1.
+              options[document.stats_menu.menu1.selectedIndex].value
+            }
+            //-->
+          </script>
+        </form>
+
+
+	 			<div class="advn-top">
+              <table>
+                <tr>
+<!--JS Sum-->     <td bgcolor="#BDBDBD" colspan="6"><I><small><B>Josh Pick Summary</B></small></I></td>
+                </tr>
+                <tr bgcolor="#BDBDBD">
+<!--Player-->     <th><small>Year</small></th>
+<!--Pick-->       <th><small>Pick</small></th>
+<!--Score-->      <th><small>Score</small></th>
+<!--Place-->      <th><small>Place</small></th>
+<!--$$ Won-->     <th><small>Earnings</small></th>
+<!--Beer Won-->   <th><small>Beers</small></th>
+                </tr>
+                <tr>
+<!--JS Year-->    <td><small>2019</small></td>
+<!--JS Pick-->    <td><small></small></td>
+<!--JS Score-->   <td><small></small></td>
+<!--JS Place-->   <td><small></small></td>
+<!--JS $$-->      <td><small>$0</small></td>
+<!--JS Beer-->    <td><small>0</small></td>
+                </tr>
+                <tr bgcolor="#DFDFDF">
+<!--JS Tot-->         <td colspan="4"><small><i><b>Totals</b></i></small></td>
+<!--JS $$ Tot-->      <td><small><i><b>$0</b></i></small></td>
+<!--JS Beer Tot-->    <td><small><i><b>0</b></i></small></td>
+                </tr>
+              </table>
+<BR>
+              <table>
+                <tr>
+<!--MW Sum-->     <td bgcolor="#BDBDBD" colspan="6"><I><small><B>Matt Pick Summary</B></small></I></td>
+                </tr>
+                <tr bgcolor="#BDBDBD">
+<!--Player-->     <th><small>Year</small></th>
+<!--Pick-->       <th><small>Pick</small></th>
+<!--Score-->      <th><small>Score</small></th>
+<!--Place-->      <th><small>Place</small></th>
+<!--$$ Won-->     <th><small>Earnings</small></th>
+<!--Beer Won-->   <th><small>Beers</small></th>
+                </tr>
+                <tr>
+<!--MW Year-->    <td><small>2019</small></td>
+<!--MW Pick-->    <td><small></small></td>
+<!--MW Score-->   <td><small></small></td>
+<!--MW Place-->   <td><small></small></td>
+<!--MW $$-->      <td><small></small></td>
+<!--MW Beer-->    <td><small></small></td>
+                </tr>
+                <tr bgcolor="#DFDFDF">
+<!--MW Tot-->         <td colspan="4"><small><i><b>Totals</b></i></small></td>
+<!--MW $$ Tot-->      <td><small><i><b>$0</b></i></small></td>
+<!--MW Beer Tot-->    <td><small><i><b>0</b></i></small></td>
+                </tr>
+              </table>
+<BR>
+              <table>
+                <tr>
+<!--TJ Sum-->     <td bgcolor="#BDBDBD" colspan="6"><I><small><B>TJ Pick Summary</B></small></I></td>
+                </tr>
+                <tr bgcolor="#BDBDBD">
+<!--Player-->     <th><small>Year</small></th>
+<!--Pick-->       <th><small>Pick</small></th>
+<!--Score-->      <th><small>Score</small></th>
+<!--Place-->      <th><small>Place</small></th>
+<!--$$ Won-->     <th><small>Earnings</small></th>
+<!--Beer Won-->   <th><small>Beers</small></th>
+                </tr>
+                <tr>
+<!--TJ Year-->    <td><small>2019</small></td>
+<!--TJ Pick-->    <td><small></small></td>
+<!--TJ Score-->   <td><small></small></td>
+<!--TJ Place-->   <td><small></small></td>
+<!--TJ $$-->      <td><small></small></td>
+<!--TJ Beer-->    <td><small></small></td>
+                </tr>
+                <tr bgcolor="#DFDFDF">
+<!--TJ Tot-->         <td colspan="4"><small><i><b>Totals</b></i></small></td>
+<!--TJ $$ Tot-->      <td><small><i><b>$0</b></i></small></td>
+<!--TJ Beer Tot-->    <td><small><i><b>0</b></i></small></td>
+                </tr>
+              </table>
+<BR>
+              <table>
+                <tr>
+<!--Overall-->     <td bgcolor="#BDBDBD" colspan="6"><I><small><B>BLANK - Overall Summary</B></small></I></td>
+                </tr>
+                <tr>
+<!--$$-->          <td colspan="6"><I><small><B>Player has won $0</B></small></I></td>
+                </tr>
+                <tr>
+<!--BEERS-->      <td colspan="6"><I><small><B>Player has won XX BEERS</B></small></I></td>
+                </tr>
+              </table>
+<BR>
+<p align="center"><small>*Denotes a Tournament Winner was selected<BR>^Carry-Over Tournament Winner</small></p>
+	 			 <div class="clearfix"></div>
+
+           </p>
+          </div>
+
+
+
+	 		</div>
+	 	</div>
+	 </div>
+	 <!--end-advn-->
+	 <!--start-footer-->
+	 <div class="footer">
+	 	<div class="container">
+
+	 			<div class="footer-bottom">
+	 				<p>TEMPLATE BY W3LAYOUTS</a></p>
+	 			</div>
+	 		</div>
+	 	</div>
+	 	<script type="text/javascript">
+									$(document).ready(function() {
+										/*
+										var defaults = {
+								  			containerID: 'toTop', // fading element id
+											containerHoverID: 'toTopHover', // fading element hover id
+											scrollSpeed: 1200,
+											easingType: 'linear'
+								 		};
+										*/
+
+										$().UItoTop({ easingType: 'easeOutQuart' });
+
+									});
+								</script>
+		<a href="#home" id="toTop" class="scroll" style="display: block;"> <span id="toTopHover" style="opacity: 1;"> </span></a>
+	 </div>
+	 <!--end-footer-->
+</body>
+</html>

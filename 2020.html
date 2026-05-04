@@ -1,0 +1,605 @@
+<!--A Design by W3layouts
+Author: W3layout
+Author URL: http://w3layouts.com
+License: Creative Commons Attribution 3.0 Unported
+License URL: http://creativecommons.org/licenses/by/3.0/
+-->
+<!DOCTYPE html>
+<html>
+<head>
+<title>PGA Golf Pick'em Challenge: Stats</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<script type="application/x-javascript"> addEventListener("load", function() { setTimeout(hideURLbar, 0); }, false); function hideURLbar(){ window.scrollTo(0,1); } </script>
+<link href="css/bootstrap.css" rel='stylesheet' type='text/css' />
+<link href="css/style.css" rel='stylesheet' type='text/css' />
+<script src="js/jquery-1.11.0.min.js"></script>
+<link href='http://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,700italic,800italic,400,300,600,700,800' rel='stylesheet' type='text/css'>
+<!---- start-smoth-scrolling---->
+<script type="text/javascript" src="js/move-top.js"></script>
+<script type="text/javascript" src="js/easing.js"></script>
+<script type="text/javascript">
+			jQuery(document).ready(function($) {
+				$(".scroll").click(function(event){
+					event.preventDefault();
+					$('html,body').animate({scrollTop:$(this.hash).offset().top},1000);
+				});
+			});
+		</script>
+<!--start-smoth-scrolling-->
+<!--start-top-nav-script-->
+		<script>
+			$(function() {
+				var pull 		= $('#pull');
+					menu 		= $('nav ul');
+					menuHeight	= menu.height();
+				$(pull).on('click', function(e) {
+					e.preventDefault();
+					menu.slideToggle();
+				});
+				$(window).resize(function(){
+	        		var w = $(window).width();
+	        		if(w > 320 && menu.is(':hidden')) {
+	        			menu.removeAttr('style');
+	        		}
+	    		});
+			});
+		</script>
+<!--End-top-nav-script-->
+<!--Table formatting-->
+<style>
+table {
+    font-family: 'Open Sans', sans-serif;
+    border-collapse: collapse;
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+td, th {
+    border: 0.5px solid #dddddd;
+    text-align: center;
+    padding: 2px;
+}
+
+</style>
+<!--End of Table formatting-->
+</head>
+<body>
+<!--start-header-->
+	<div class="header" id="home">
+		<div class="container">
+			<div class="head">
+			<div class="logo">
+				<a href="index.html"><img src="images/PGA_Logo.png" alt="" /></a>
+			</div>
+			<div class="navigation">
+				 <span class="menu"></span>
+					<ul class="navig">
+						<li><a href="index.html">home</a></li>
+						<li><a href="schedule.html">schedule</a></li>
+						<li><a href="weekly.html">weekly</a></li>
+						<li><a href="stats.html">stats</a></li>
+						<li><a href="rules.html">rules</a></li>
+						<li><a href="archive.html"  class="active">archive</a></li>
+						<li><a href="t_summary.html">tournament summary</a></li>
+					</ul>
+			</div>
+				<div class="clearfix"></div>
+			</div>
+			</div>
+		</div>
+	<!-- script-for-menu -->
+	<!-- script-for-menu -->
+		 <script>
+				$("span.menu").click(function(){
+					$(" ul.navig").slideToggle("slow" , function(){
+					});
+				});
+		 </script>
+		 <!-- script-for-menu -->
+
+	 <!--start-advn-->
+	 <div class="advn">
+	 	<div class="container">
+	 		<div class="advn-main">
+	 			<h3>2020 Statistics</h3>
+	 			<div class="advn-top">
+              <table>
+                <tr bgcolor="#BDBDBD">
+<!--Tourney-->    <th><small>Tournament</small></th>
+<!--Pick-->       <th><small>Josh</small></th>
+<!--Score-->      <th><small>Matt</small></th>
+<!--Score-->      <th><small>TJ</small></th>
+                </tr>
+                <tr>
+<!--Tourney-->    <td><small><a href="https://www.espn.com/golf/leaderboard/_/tournamentId/401219478" target="_blank"><B>The Masters</B></a></small></td>
+<!--Josh-->        <td><small>Rory McIlroy<BR>$437,000<BR>+24 BEERS</small></td>
+<!--Matt-->        <td><small>Hideki Matsuyama<BR>$212,625<BR>+0 BEERS</small></td>
+<!--TJ-->          <td><small>Brooks Koepka<BR>$358,417<BR>+0 BEERS</small></td>
+                </tr>
+                <tr>
+<!--Tourney-->    <td><small><a href="https://www.espn.com/golf/leaderboard/_/tournamentId/401219800" target="_blank"><B>Houston Open</B></a></small></td>
+<!--Josh-->        <td><small>Phil Mickelson<BR>$0<BR>+0 BEERS</small></td>
+<!--Matt-->        <td><small>Tyrrell Hatton<BR>$212,625<BR>+12 BEERS</small></td>
+<!--TJ-->          <td><small>Viktor Hovland<BR>$113,750<BR>+0 BEERS</small></td>
+                </tr>
+                <tr>
+<!--Tourney-->    <td><small><a href="https://www.espn.com/golf/leaderboard/_/tournamentId/401219797" target="_blank"><B>ZOZO Championship</B></a></small></td>
+<!--Josh-->        <td><small>Matthew Wolff<BR>$17,560<BR>+0 BEERS</small></td>
+<!--Matt-->        <td><small>Daniel Berger<BR>$95,858<BR>+12 BEERS</small></td>
+<!--TJ-->          <td><small>Tyrrell Hatton<BR>$50,137<BR>+0 BEERS</small></td>
+                </tr>
+                <tr>
+<!--Tourney-->    <td><small><a href="https://www.espn.com/golf/leaderboard/_/tournamentId/401219795" target="_blank"><B>Shriners Hospitals for Children Open</B></a></small></td>
+<!--Josh-->        <td><small>Scottie Scheffler<BR>$0<BR>+0 BEERS</small></td>
+<!--Matt-->        <td><small>Harris English<BR>$0<BR>+0 BEERS</small></td>
+<!--TJ-->          <td><small>Matthew Wolff<BR>$623,000<BR>+12 BEERS</small></td>
+                </tr>
+                <tr>
+<!--Tourney-->    <td><small><a href="https://www.espn.com/golf/leaderboard/_/tournamentId/401219333" target="_blank"><B>US Open</B></a></small></td>
+<!--Josh-->        <td><small>Justin Thomas<BR>$302,236<BR>+6 BEERS</small></td>
+<!--Matt-->        <td><small>Tony Finau<BR>$302,236<BR>+6 BEERS</small></td>
+<!--TJ-->          <td><small>Collin Morikawa<BR>$0<BR>+0 BEERS</small></td>
+                </tr>
+                <tr>
+<!--Tourney-->    <td><small><a href="https://www.espn.com/golf/leaderboard/_/tournamentId/401155475" target="_blank"><B>BMW Championship (Playoff #2)</B></a></small></td>
+<!--Josh-->        <td><small>Hideki Matsuyama<BR>$551,000<BR>+12 BEERS</small></td>
+<!--Matt-->        <td><small>Scottie Scheffler<BR>$106,780<BR>+0 BEERS</small></td>
+<!--TJ-->          <td><small>Daniel Berger<BR>$69,469<BR>+0 BEERS</small></td>
+                </tr>
+                <tr>
+<!--Tourney-->    <td><small><a href="https://www.espn.com/golf/leaderboard/_/tournamentId/401155474" target="_blank"><B>N Trust (Playoff #1)</B></a></small></td>
+<!--Josh-->        <td><small>Adam Scott<BR>$21,565<BR>+12 BEERS</small></td>
+<!--Matt-->        <td><small>Collin Morikawa<BR>$0<BR>+0 BEERS</small></td>
+<!--TJ-->          <td><small>Jason Day<BR>$0<BR>+0 BEERS</small></td>
+                </tr>
+                <tr>
+<!--Tourney-->    <td><small><a href="https://www.espn.com/golf/leaderboard/_/tournamentId/401155473" target="_blank"><B>Wyndham Championship</B></a></small></td>
+<!--Josh-->        <td><small>Brandt Snedeker<BR>$20,416<BR>+0 BEERS</small></td>
+<!--Matt-->        <td><small>Webb Simpson<BR>$312,400<BR>+12 BEERS</small></td>
+<!--TJ-->          <td><small>Paul Casey<BR>$37,440<BR>+0 BEERS</small></td>
+                </tr>
+                <tr>
+<!--Tourney-->    <td><small><a href="https://www.espn.com/golf/leaderboard/_/tournamentId/401219481" target="_blank"><B>PGA Championship</B></a></small></td>
+<!--Josh-->        <td><small>Bryson DeChambeau<BR>$404,350<BR>+24 BEERS</small></td>
+<!--Matt-->        <td><small>Brooks Koepka<BR>$69,500<BR>+0 BEERS</small></td>
+<!--TJ-->          <td><small>Xander Schauffele<BR>$252,123<BR>+0 BEERS</small></td>
+                </tr>
+                <tr>
+<!--Tourney-->    <td><small><a href="https://www.espn.com/golf/leaderboard/_/tournamentId/401155467" target="_blank"><B>WGC-FedEx St Jude Invitational</B></a></small></td>
+<!--Josh-->        <td><small>Patrick Reed<BR>$46,500<BR>+0 BEERS</small></td>
+<!--Matt-->        <td><small>Patrick Cantlay<BR>$56,111<BR>+0 BEERS</small></td>
+<!--TJ-->          <td><small>Webb Simpson<BR>$166,667<BR>+12 BEERS</small></td>
+                </tr>
+                <tr>
+<!--Tourney-->    <td><small><a href="https://www.espn.com/golf/leaderboard/_/tournamentId/401155472" target="_blank"><B>3M Open</B></a></small></td>
+<!--Josh-->        <td><small>Lucas Glover<BR>$0<BR>+0 BEERS</small></td>
+<!--Matt-->        <td><small>Matthew Wolff<BR>$127,050<BR>+0 BEERS</small></td>
+<!--TJ-->          <td><small>Tony Finau<BR>$250,800<BR>+12 BEERS</small></td>
+                </tr>
+                <tr>
+<!--Tourney-->    <td><small><a href="https://www.espn.com/golf/leaderboard/_/tournamentId/401155461" target="_blank"><B>The Memorial</B></a></small></td>
+<!--Josh-->        <td><small>Xander Schauffele<BR>$171,585<BR>+12 BEERS</small></td>
+<!--Matt-->        <td><small>Abraham Ancer<BR>$21,111<BR>+0 BEERS</small></td>
+<!--TJ-->          <td><small>Patrick Cantlay<BR>$51,925<BR>+0 BEERS</small></td>
+                </tr>
+                <tr>
+<!--Tourney-->    <td><small><a href="https://www.espn.com/golf/leaderboard/_/tournamentId/401219498" target="_blank"><B>RBC Heritage</B></a></small></td>
+<!--Josh-->        <td><small>Gary Woodland<BR>$15,620<BR>+0 BEERS</small></td>
+<!--Matt-->        <td><small>Xander Schauffele<BR>$15,194<BR>+0 BEERS</small></td>
+<!--TJ-->          <td><small>Jon Rahm<BR>$32,299<BR>+12 BEERS</small></td>
+                </tr>
+                <tr>
+<!--Tourney-->    <td><small><a href="https://www.espn.com/golf/leaderboard/_/tournamentId/4011554238" target="_blank"><B>Charles Schwab Challenge</B></a></small></td>
+<!--Josh-->        <td><small>Jordan Spieth<BR>$181,875<BR>+0 BEERS</small></td>
+<!--Matt-->        <td><small>Bryson DeChambeau<BR>$366,094<BR>+12 BEERS</small></td>
+<!--TJ-->          <td><small>Webb Simpson<BR>$0<BR>+0 BEERS</small></td>
+                </tr>
+                <tr>
+<!--Tourney-->    <td><small><a href="https://www.espn.com/golf/leaderboard/_/tournamentId/4011554237" target="_blank"><B>Arnold Palmer Invitational</B></a></small></td>
+<!--Josh-->        <td><small>Marc Leishman<BR>$1,013,700<BR>+12 BEERS</small></td>
+<!--Matt-->        <td><small>Jason Day<BR>$0<BR>+0 BEERS</small></td>
+<!--TJ-->          <td><small>Bryson DeChambeau<BR>$455,700<BR>+0 BEERS</small></td>
+                </tr>
+                <tr>
+<!--Tourney-->    <td><small><a href="https://www.espn.com/golf/leaderboard/_/tournamentId/4011554236" target="_blank"><B>The Honda Classic</B></a></small></td>
+<!--Josh-->        <td><small>Billy Horschel<BR>$24,850<BR>+0 BEERS</small></td>
+<!--Matt-->        <td><small>Gary Woodland<BR>$204,750<BR>+0 BEERS</small></td>
+<!--TJ-->          <td><small>Tommy Fleetwood<BR>$483,000<BR>+12 BEERS</small></td>
+                </tr>
+                <tr>
+<!--Tourney-->    <td><small><a href="https://www.espn.com/golf/leaderboard/_/tournamentId/4011554234" target="_blank"><B>WGC Mexico Championship</B></a></small></td>
+<!--Josh-->        <td><small>Tommy Fleetwood<BR>$125,500<BR>+0 BEERS</small></td>
+<!--Matt-->        <td><small>Rory McIlroy<BR>$430,000<BR>+12 BEERS</small></td>
+<!--TJ-->          <td><small>Dustin Johnson<BR>$45,500<BR>+0 BEERS</small></td>
+                </tr>
+                <tr>
+<!--Tourney-->    <td><small><a href="https://www.espn.com/golf/leaderboard/_/tournamentId/401155423" target="_blank"><B>Genesis Open</B></a></small></td>
+<!--Josh-->        <td><small>Dustin Johnson<BR>$234,825<BR>+12 BEERS</small></td>
+<!--Matt-->        <td><small>Justin Thomas<BR>$0<BR>+0 BEERS</small></td>
+<!--TJ-->          <td><small>Bubba Watson<BR>$0<BR>+0 BEERS</small></td>
+                </tr>
+                <tr>
+<!--Tourney-->    <td><small><a href="https://www.espn.com/golf/leaderboard/_/tournamentId/401155422" target="_blank"><B>Pebble Beach Pro-Am</B></a></small></td>
+<!--Josh-->        <td><small>Jason Day<BR>$382,200<BR>+12 BEERS</small></td>
+<!--Matt-->        <td><small>Dustin Johnson<BR>$43,550<BR>+0 BEERS</small></td>
+<!--TJ-->          <td><small>Brandt Snedeker<BR>$0<BR>+0 BEERS</small></td>
+                </tr>
+                <tr>
+<!--Tourney-->    <td><small><a href="https://www.espn.com/golf/leaderboard/_/tournamentId/401155421" target="_blank"><B>Waste Management Phoenix Open</B></a></small></td>
+<!--Josh-->        <td><small>Jon Rahm<BR>$170,768<BR>+0 BEERS</small></td>
+<!--Matt-->        <td><small>Matt Kuchar<BR>$97,212<BR>+0 BEERS</small></td>
+<!--TJ-->          <td><small>Justin Thomas<BR>$386,900<BR>+12 BEERS</small></td>
+                </tr>
+                <tr>
+<!--Tourney-->    <td><small><a href="https://www.espn.com/golf/leaderboard/_/tournamentId/401155420" target="_blank"><B>Farmers Insurance Open</B></a></small></td>
+<!--Josh-->        <td><small>Tony Finau<BR>$253,125<BR>+0 BEERS</small></td>
+<!--Matt-->        <td><small>Jon Rahm<BR>$817,500<BR>+12 BEERS</small></td>
+<!--TJ-->          <td><small>Hideki Matsuyama<BR>$22,950<BR>+0 BEERS</small></td>
+                </tr>
+                <tr>
+<!--Tourney-->    <td><small><a href="https://www.espn.com/golf/leaderboard/_/tournamentId/401155418" target="_blank"><B>The Sony Open</B></a></small></td>
+<!--Josh-->        <td><small>Webb Simpson<BR>$455,400<BR>+12 BEERS</small></td>
+<!--Matt-->        <td><small>Justin Thomas<BR>$0<BR>+0 BEERS</small></td>
+<!--TJ-->          <td><small>Matt Kuchar<BR>$0<BR>+0 BEERS</small></td>
+                </tr>
+
+                <tr bgcolor="#DFDFDF">
+<!--$$-->         <td><small><b>$$ Totals</b></small></td>
+<!--JS $$-->      <td><small><B>$4,830,075</B></small></td>
+<!--MW $$-->      <td><small><B>$3,493,596</B></small></td>
+<!--TJ $$-->      <td><small><B>$3,404,077</B></small></td>
+                </tr>
+                <tr bgcolor="#DFDFDF">
+<!--$$-->         <td><small><b>$$ Diff</b></small></td>
+<!--JS $$-->      <td><small><B>$0</B></small></td>
+<!--MW $$-->      <td><small><font color="red"><B>($1,336,479)</B></font></small></td>
+<!--TJ $$-->      <td><small><font color="red"><B>($1,425,998)</B></font></small></td>
+                </tr>
+                <tr bgcolor="#DFDFDF">
+<!--Beers-->       <td><small><b>Total Beers Won</b></small></td>
+<!--JS Beer-->     <td><small><B>138</B></small></td>
+<!--MW Beer-->     <td><small><B>78</B></small></td>
+<!--TJ Beer-->     <td><small><B>72</B></small></td>
+                </tr>
+                <tr bgcolor="#DFDFDF">
+<!--Beers-->       <td><small><b>Total Beers Lost</b></small></td>
+<!--JS Beer-->     <td><small><font color="red"><B>(72)</B></font></small></td>
+<!--MW Beer-->     <td><small><font color="red"><B>(102)</B></font></small></td>
+<!--TJ Beer-->     <td><small><font color="red"><B>(114)</B></font></small></td>
+                </tr>
+                <tr bgcolor="#DFDFDF">
+<!--Beers-->       <td><small><b>$$ Leader Beer Bonus</b></small></td>
+<!--JS Beer-->     <td><small><B>24</B></small></td>
+<!--MW Beer-->     <td><small><font color="red"><B>(12)</B></font></small></td>
+<!--TJ Beer-->     <td><small><font color="red"><B>(12)</B></font></small></td>
+                </tr>
+                <tr bgcolor="#DFDFDF">
+<!--Beers-->       <td><small><b>Total Beers Won/Lost</b></small></td>
+<!--JS Beer-->     <td><small><B>90</B></small></td>
+<!--MW Beer-->     <td><small><font color="red"><B>(36)</B></font></small></td>
+<!--TJ Beer-->     <td><small><font color="red"><B>(54)</B></font></small></td>
+                </tr>
+                <tr bgcolor="#DFDFDF">
+<!--Beers-->       <td><small><b>Record</b></small></td>
+<!--JS Beer-->     <td><small><B>10-12-0</B></small></td>
+<!--MW Beer-->     <td><small><B>7-15-0</B></small></td>
+<!--TJ Beer-->     <td><small><B>6-16-0</B></small></td>
+                </tr>
+              </table>
+	 			   </div>
+	 				<div class="clearfix"></div>
+
+
+
+	 			<div class="advn-top">
+              <table>
+                <tr bgcolor="#BDBDBD">
+<!--Category-->   <th colspan="6"><small>Josh 2020 Pick Summary</small></th>
+                </tr>
+                <tr bgcolor="#BDBDBD">
+<!--Category-->   <th><small>Category</small></th>
+<!--Tourney-->    <th><small>Tournament</small></th>
+<!--Player-->     <th><small>Player</small></th>
+<!--Score-->      <th><small>Score</small></th>
+<!--Finish-->     <th><small>Finish</small></th>
+<!--Earnings-->   <th><small>Earnings</small></th>
+                </tr>
+                <tr>
+<!--Winners-->      <td><small><B>Winners</B></small></td>
+<!--Tourney-->      <td><small></small></td>
+<!--Player-->       <td><small></small></td>
+<!--Score-->        <td><small></small></td>
+<!--Finish-->       <td><small></small></td>
+<!--Earnings-->     <td><small></small></td>
+                </tr>
+                <tr>
+<!--Top 5-->        <td><small><B>Top 5</B></small></td>
+<!--Tourney-->      <td><small>Sony<BR>Pebble<BR>API<BR>PGA Champ<BR>BMW<BR>Masters</small></td>
+<!--Player-->       <td><small>Simpson<BR>Day<BR>Leishman<BR>DeChambeau<BR>Matsuyama<BR>McIlroy</small></td>
+<!--Score-->        <td><small>-10<BR>-11<BR>-3<BR>-10<BR>-2<BR>-11</small></td>
+<!--Finish-->       <td><small>3<BR>4<BR>2<BR>T4<BR>T3<BR>T5</small></td>
+<!--Earnings-->     <td><small>$455,400<BR>$382,200<BR>$1,013,700<BR>$404,350<BR>$551,000<BR>$437,000</small></td>
+                </tr>
+                <tr>
+<!--Top 10-->       <td><small><B>Top 10</B></small></td>
+<!--Tourney-->      <td><small>Farmers<BR>W.M.P.O<BR>Genesis<BR>C Schwab<BR>US Open</small></td>
+<!--Player-->       <td><small>Finau<BR>Rahm<BR>D-Johnson<BR>Spieth<BR>Thomas</small></td>
+<!--Score-->        <td><small>-10<BR>-11<BR>-7<BR>-11<BR>+6</small></td>
+<!--Finish-->       <td><small>T6<BR>T9<BR>T10<BR>T10<BR>T8</small></td>
+<!--Earnings-->     <td><small>$253,125<BR>$170,768<BR>$234,825<BR>$181,875<BR>$302,236</small></td>
+                </tr>
+                <tr>
+<!--Top 15-->       <td><small><B>Top 15</B></small></td>
+<!--Tourney-->      <td><small>Memorial</small></td>
+<!--Player-->       <td><small>Schauffele</small></td>
+<!--Score-->        <td><small>+1</small></td>
+<!--Finish-->       <td><small>T13</small></td>
+<!--Earnings-->     <td><small>$171,585</small></td>
+                </tr>
+                <tr>
+<!--Top 25-->       <td><small><B>Top 25</B></small></td>
+<!--Tourney-->      <td><small>WGC-Mexico</small></td>
+<!--Player-->       <td><small>Fleetwood</small></td>
+<!--Score-->        <td><small>-6</small></td>
+<!--Finish-->       <td><small>T18</small></td>
+<!--Earnings-->     <td><small>$125,500</small></td>
+                </tr>
+                <tr>
+<!--Top 50-->       <td><small><B>Top 50</B></small></td>
+<!--Tourney-->      <td><small>Honda<BR>WGC-StJude<BR>Wyndham<BR>ZOZO</small></td>
+<!--Player-->       <td><small>Horschel<BR>Reed<BR>Snedeker<BR>Wolff</small></td>
+<!--Score-->        <td><small>+5<BR>E<BR>-7<BR>-9</small></td>
+<!--Finish-->       <td><small>T42<BR>T47<BR>T42<BR>T50</small></td>
+<!--Earnings-->     <td><small>$24,850<BR>$46,500<BR>$20,416<BR>$17,560</small></td>
+                </tr>
+                <tr>
+<!--Top 75-->       <td><small><B>Top 75</B></small></td>
+<!--Tourney-->      <td><small>RBC<BR>N Trust</small></td>
+<!--Player-->       <td><small>Woodland<BR>Scott</small></td>
+<!--Score-->        <td><small>-6<BR>-6</small></td>
+<!--Finish-->       <td><small>T62<BR>T58</small></td>
+<!--Earnings-->     <td><small>$15,620<BR>$21,565</small></td>
+                </tr>
+                <tr>
+<!--MC/WD-->        <td><small><B>MC/WD</B></small></td>
+<!--Tourney-->      <td><small>3M Open<BR>Shriners<BR>Houston</small></td>
+<!--Player-->       <td><small>Glover<BR>Scheffler<BR>Mickelson</small></td>
+<!--Score-->        <td><small>MC<BR>MC<BR>MC</small></td>
+<!--Finish-->       <td><small>MC<BR>MC<BR>MC</small></td>
+<!--Earnings-->     <td><small>$0<BR>$0<BR>$0</small></td>
+                </tr>
+              </table>
+	 			   </div>
+	 				<div class="clearfix"></div>
+
+	 			<div class="advn-top">
+              <table>
+                <tr bgcolor="#BDBDBD">
+<!--Category-->   <th colspan="6"><small>Matt 2020 Pick Summary</small></th>
+                </tr>
+                <tr bgcolor="#BDBDBD">
+<!--Category-->   <th><small>Category</small></th>
+<!--Tourney-->    <th><small>Tournament</small></th>
+<!--Player-->     <th><small>Player</small></th>
+<!--Score-->      <th><small>Score</small></th>
+<!--Finish-->     <th><small>Finish</small></th>
+<!--Earnings-->   <th><small>Earnings</small></th>
+                </tr>
+                <tr>
+<!--Winners-->      <td><small><B>Winners</B></small></td>
+<!--Tourney-->      <td><small></small></td>
+<!--Player-->       <td><small></small></td>
+<!--Score-->        <td><small></small></td>
+<!--Finish-->       <td><small></small></td>
+<!--Earnings-->     <td><small></small></td>
+                </tr>
+                <tr>
+<!--Top 5-->        <td><small><B>Top 5</B></small></td>
+<!--Tourney-->      <td><small>Farmers<BR>WGC-Mexico<BR>C Schwab<BR>Wyndham</small></td>
+<!--Player-->       <td><small>Rahm<BR>McIlroy<BR>DeChambeau<BR>Simpson</small></td>
+<!--Score-->        <td><small>-14<BR>-14<BR>-14<BR>-18</small></td>
+<!--Finish-->       <td><small>2<BR>5<BR>T3<BR>T3</small></td>
+<!--Earnings-->     <td><small>$817,500<BR>$430,000<BR>$366,094<BR>$312,400</small></td>
+                </tr>
+                <tr>
+<!--Top 10-->       <td><small><B>Top 10</B></small></td>
+<!--Tourney-->      <td><small>Honda<BR>US Open<BR>Houston</small></td>
+<!--Player-->       <td><small>Woodland<BR>Finau<BR>Hatton</small></td>
+<!--Score-->        <td><small>-2<BR>+6<BR>-7</small></td>
+<!--Finish-->       <td><small>T8<BR>T8<BR>T7</small></td>
+<!--Earnings-->     <td><small>$204,750<BR>$302,236<BR>$212,625</small></td>
+                </tr>
+                <tr>
+<!--Top 15-->       <td><small><B>Top 15</B></small></td>
+<!--Tourney-->      <td><small>3M Open<BR>Masters</small></td>
+<!--Player-->       <td><small>Wolff<BR>Matsuyama</small></td>
+<!--Score-->        <td><small>-14<BR>-8</small></td>
+<!--Finish-->       <td><small>T12<BR>T13</small></td>
+<!--Earnings-->     <td><small>$127,050<BR>$215,625</small></td>
+                </tr>
+                <tr>
+<!--Top 25-->       <td><small><B>Top 25</B></small></td>
+<!--Tourney-->      <td><small>W.M.P.O<BR>BMW<BR>ZOZO</small></td>
+<!--Player-->       <td><small>Kuchar<BR>Scheffler<BR>Berger</small></td>
+<!--Score-->        <td><small>-10<BR>+5<BR>-15</small></td>
+<!--Finish-->       <td><small>T16<BR>T20<BR>T17</small></td>
+<!--Earnings-->     <td><small>$97,212<BR>$106,780<BR>$95,858</small></td>
+                </tr>
+                <tr>
+<!--Top 50-->       <td><small><B>Top 50</B></small></td>
+<!--Tourney-->      <td><small>Pebble<BR>WGC-StJude<BR>PGA Champ</small></td>
+<!--Player-->       <td><small>D-Johnson<BR>Cantlay<BR>Koepka</small></td>
+<!--Score-->        <td><small>-3<BR>-3<BR>-3</small></td>
+<!--Finish-->       <td><small>T32<BR>T35<BR>T29</small></td>
+<!--Earnings-->     <td><small>$43,550<BR>$56,111<BR>$69,500</small></td>
+                </tr>
+                <tr>
+<!--Top 75-->       <td><small><B>Top 75</B></small></td>
+<!--Tourney-->      <td><small>RBC<BR>Memorial</small></td>
+<!--Player-->       <td><small>Schauffele<BR>Ancer</small></td>
+<!--Score-->        <td><small>-5<BR>+10</small></td>
+<!--Finish-->       <td><small>T64<BR>T58</small></td>
+<!--Earnings-->     <td><small>$15,194<BR>$21,111</small></td>
+                </tr>
+                <tr>
+<!--MC/WD-->        <td><small><B>MC/WD</B></small></td>
+<!--Tourney-->      <td><small>Sony<BR>Genesis<BR>API<BR>N Trust<BR>Shriners</small></td>
+<!--Player-->       <td><small>Thomas<BR>Thomas<BR>Day<BR>Morikawa<BR>English</small></td>
+<!--Score-->        <td><small>MC<BR>MC<BR>WD<BR>MC<BR>MC</small></td>
+<!--Finish-->       <td><small>MC<BR>MC<BR>WD<BR>MC<BR>MC</small></td>
+<!--Earnings-->     <td><small>$0<BR>$0<BR>$0<BR>$0<BR>$0</small></td>
+                </tr>
+              </table>
+	 			   </div>
+	 				<div class="clearfix"></div>
+
+           	 			<div class="advn-top">
+              <table>
+                <tr bgcolor="#BDBDBD">
+<!--Category-->   <th colspan="6"><small>TJ 2020 Pick Summary</small></th>
+                </tr>
+                <tr bgcolor="#BDBDBD">
+<!--Category-->   <th><small>Category</small></th>
+<!--Tourney-->    <th><small>Tournament</small></th>
+<!--Player-->     <th><small>Player</small></th>
+<!--Score-->      <th><small>Score</small></th>
+<!--Finish-->     <th><small>Finish</small></th>
+<!--Earnings-->   <th><small>Earnings</small></th>
+                </tr>
+                <tr>
+<!--Winners-->      <td><small><B>Winners</B></small></td>
+<!--Tourney-->      <td><small></small></td>
+<!--Player-->       <td><small></small></td>
+<!--Score-->        <td><small></small></td>
+<!--Finish-->       <td><small></small></td>
+<!--Earnings-->     <td><small></small></td>
+                </tr>
+                <tr>
+<!--Top 5-->        <td><small><B>Top 5</B></small></td>
+<!--Tourney-->      <td><small>W.M.P.O<BR>Honda<BR>API<BR>3M Open<BR>Shriners</small></td>
+<!--Player-->       <td><small>Thomas<BR>Fleetwood<BR>DeChambeau<BR>Finau<BR>Wolff</small></td>
+<!--Score-->        <td><small>-14<BR>-4<BR>-1<BR>-16<BR>-23</small></td>
+<!--Finish-->       <td><small>T3<BR>3<BR>4<BR>T3<BR>T2</small></td>
+<!--Earnings-->     <td><small>$386,900<BR>$483,000<BR>$455,700<BR>$250,800<BR>$623,000</small></td>
+                </tr>
+                <tr>
+<!--Top 10-->       <td><small><B>Top 10</B></small></td>
+<!--Tourney-->      <td><small>PGA Champ<BR>Masters</small></td>
+<!--Player-->       <td><small>Schauffele<BR>Koepka</small></td>
+<!--Score-->        <td><small>-8<BR>-10</small></td>
+<!--Finish-->       <td><small>T10<BR>T7</small></td>
+<!--Earnings-->     <td><small>$252,123<BR>$358,417</small></td>
+                </tr>
+                <tr>
+<!--Top 15-->       <td><small><B>Top 15</B></small></td>
+<!--Tourney-->      <td><small>WGC-StJude<BR>Houston</small></td>
+<!--Player-->       <td><small>Simpson<BR>Hovland</small></td>
+<!--Score-->        <td><small>-8<BR>-5</small></td>
+<!--Finish-->       <td><small>T12<BR>T15</small></td>
+<!--Earnings-->     <td><small>$166,667<BR>$113,750</small></td>
+                </tr>
+                <tr>
+<!--Top 25-->       <td><small><B>Top 25</B></small></td>
+<!--Tourney-->      <td><small>BMW</small></td>
+<!--Player-->       <td><small>Berger</small></td>
+<!--Score-->        <td><small>+6</small></td>
+<!--Finish-->       <td><small>T25</small></td>
+<!--Earnings-->     <td><small>$69,469</small></td>
+                </tr>
+                <tr>
+<!--Top 50-->       <td><small><B>Top 50</B></small></td>
+<!--Tourney-->      <td><small>Farmers<BR>WGC-Mexico<BR>RBC<BR>Memorial<BR>Wyndham<BR>ZOZO</small></td>
+<!--Player-->       <td><small>Matsuyama<BR>D-Johnson<BR>Rahm<BR>Cantlay<BR>Casey<BR>Hatton</small></td>
+<!--Score-->        <td><small>-3<BR>E<BR>-12<BR>+4<BR>-9<BR>-13</small></td>
+<!--Finish-->       <td><small>T45<BR>T48<BR>T33<BR>T32<BR>T31<BR>T28</small></td>
+<!--Earnings-->     <td><small>$22,950<BR>$45,500<BR>$32,299<BR>$51,925<BR>$37,440<BR>$50,137</small></td>
+                </tr>
+                <tr>
+<!--Top 75-->       <td><small><B>Top 75</B></small></td>
+<!--Tourney-->      <td><small></small></td>
+<!--Player-->       <td><small></small></td>
+<!--Score-->        <td><small></small></td>
+<!--Finish-->       <td><small></small></td>
+<!--Earnings-->     <td><small></small></td>
+                </tr>
+                <tr>
+<!--MC/WD-->        <td><small><B>MC/WD</B></small></td>
+<!--Tourney-->      <td><small>Sony<BR>Pebble<BR>Genesis<BR>C Schwab<BR>N Trust<BR>US Open</small></td>
+<!--Player-->       <td><small>Kuchar<BR>Snedeker<BR>Watson<BR>Simpson<BR>Day<BR>Morikawa</small></td>
+<!--Score-->        <td><small>MC<BR>MC<BR>MC<BR>MC<BR>MC<BR>MC</small></td>
+<!--Finish-->       <td><small>MC<BR>MC<BR>MC<BR>MC<BR>MC<BR>MC</small></td>
+<!--Earnings-->     <td><small>$0<BR>$0<BR>$0<BR>$0<BR>$0<BR>$0</small></td>
+                </tr>
+              </table>
+	 			   </div>
+	 				<div class="clearfix"></div>
+<BR>
+	 			<div class="advn-top">
+          <p align="center">
+             <B><i><small>2020 PGA Pick'em Challenge Rules</small></B></i>
+          </p>
+          <p align="left">
+             <small>1) Each tournament is weighted by beers. The player that finished better wins allotted beers.</small>
+             <BR>
+             <small>2) If the player that is picked wins the tournament, the beer total is doubled.</small>
+             <BR>
+             <small>3) A player can only be used once, unless:<BR>
+                       &nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;- The Picked Player wins a tournament, then he can be used again once. <BR>
+                       &nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;- The Picked Player misses the cut (MC), then he can be used again once (in a non-Major, non-Playoff Event)</small>
+             <BR>
+             <small>4) At most, a Player can only be used twice</small>
+             <BR>
+             <small>5) If all three players tie, that beer total is carried over and added to the beer total for the next tournament.<BR>
+                       &nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;- If the top two players tie, the loser pays half of beers bet to each winner</small>
+             <BR>
+             <small>6) If there is a tie in the final event (BMW Championship), the tiebreaker goes to whichever golfer below finishes higher in the 2020 Olympics in Tokyo. <BR>
+                       &nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;- Josh's 2020 Tiebreaker Pick: <BR>
+                       &nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;- Matt's 2020 Tiebreaker Pick: <BR>
+                       &nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;- TJ's 2020 Tiebreaker Pick: </small>
+
+             <BR>
+             <small>7) The Overal Money Leader receives a bonus 12 beers from each player (24 beers total).</small>
+             <BR>
+             <small>8) The yearly winner is determined by whomever has accumulated the most beers (including bonus) at the end of the year. That player receives the difference in total beers won.</small>
+
+          </p>
+
+	 			 <div class="clearfix"></div>
+
+        </p>
+
+	 		</div>
+	 	</div>
+	 </div>
+	 <!--end-advn-->
+	 <!--start-footer-->
+	 <div class="footer">
+	 	<div class="container">
+
+	 			<div class="footer-bottom">
+	 				<p>TEMPLATE BY W3LAYOUTS</a></p>
+	 			</div>
+	 		</div>
+	 	</div>
+	 	<script type="text/javascript">
+									$(document).ready(function() {
+										/*
+										var defaults = {
+								  			containerID: 'toTop', // fading element id
+											containerHoverID: 'toTopHover', // fading element hover id
+											scrollSpeed: 1200,
+											easingType: 'linear'
+								 		};
+										*/
+
+										$().UItoTop({ easingType: 'easeOutQuart' });
+
+									});
+								</script>
+		<a href="#home" id="toTop" class="scroll" style="display: block;"> <span id="toTopHover" style="opacity: 1;"> </span></a>
+	 </div>
+	 <!--end-footer-->
+</body>
+</html>
